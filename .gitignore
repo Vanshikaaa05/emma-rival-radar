@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+site/
+public/
+data/snapshots/
+data/bundle-*.json
