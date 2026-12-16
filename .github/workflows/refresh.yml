@@ -1,0 +1,72 @@
+name: Refresh Emma Rival Radar
+
+on:
+  schedule:
+    - cron: "30 0 * * *"        # 06:00 India time, every day
+  workflow_dispatch:             # "Run workflow" button in the Actions tab
+  push:
+    paths: ["data/wakefit-today.json"]   # uploading the Wakefit file re-publishes the site
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: radar
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    env:
+      SITE_PASSWORD: ${{ secrets.SITE_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install cryptography
+
+      - name: Work out today's date (India)
+        run: echo "DATE=$(TZ=Asia/Kolkata date +%F)" >> "$GITHUB_ENV"
+
+      - name: Unlock saved history
+        run: python crypt_tool.py unpack
+
+      - name: Collect prices (daily run)
+        if: github.event_name != 'push'
+        run: |
+          python collect.py "$DATE"
+          if ! python check_failed.py "$DATE"; then
+            echo "A brand failed (probably rate limit). Waiting 10 minutes, retrying once."
+            sleep 600
+            python collect.py "$DATE"
+          fi
+
+      - name: Merge uploaded Wakefit file (upload run)
+        if: github.event_name == 'push'
+        run: python merge_wakefit.py "$DATE"
+
+      - name: Build and encrypt website
+        run: |
+          python export_site.py
+          python protect_site.py
+          python crypt_tool.py pack
+
+      - name: Save encrypted history to the repo
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add data/history.enc
+          git diff --cached --quiet || git commit -m "History for $DATE"
+          git pull --rebase
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: public }
+      - id: deploy
+        uses: actions/deploy-pages@v4
