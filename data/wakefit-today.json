@@ -1,16 +1,16 @@
 {
  "brand": "Wakefit",
- "collectedAt": "2026-12-17",
+ "collectedAt": "2026-12-28",
  "site": {
   "url": "https://www.wakefit.co",
   "trialNights": 100,
   "freeDelivery": null,
   "emi": "No Cost EMI",
-  "festiveBanner": "Use code LIVING (Ends TODAY!) to Get up to 59% off + Additional 11% off with bank offers.",
+  "festiveBanner": "Use code UPGRADE (till 31st Dec) to Get up to 59% off + Additional 11% off with bank offers.",
   "couponCodes": [
-   "LIVING"
+   "UPGRADE"
   ],
-  "priceNote": "Prices include coupon LIVING"
+  "priceNote": "Prices include coupon UPGRADE"
  },
  "products": [
   {
@@ -24,7 +24,7 @@
    "fromPrice": 7870,
    "fromMrp": null,
    "rating": 4.5,
-   "reviewCount": 963,
+   "reviewCount": 1010,
    "warrantyYears": 7,
    "inStock": null,
    "pageCheck": "match"
@@ -40,7 +40,7 @@
    "fromPrice": 11246,
    "fromMrp": null,
    "rating": 4.5,
-   "reviewCount": 488272,
+   "reviewCount": 488627,
    "warrantyYears": null,
    "inStock": null,
    "pageCheck": "match"
@@ -56,7 +56,7 @@
    "fromPrice": 14974,
    "fromMrp": null,
    "rating": 4.5,
-   "reviewCount": 11030,
+   "reviewCount": 11043,
    "warrantyYears": 10,
    "inStock": null,
    "pageCheck": "match"
@@ -72,7 +72,7 @@
    "fromPrice": 12049,
    "fromMrp": null,
    "rating": 4.3,
-   "reviewCount": 134,
+   "reviewCount": 140,
    "warrantyYears": 7,
    "inStock": null,
    "pageCheck": "match"
@@ -88,7 +88,7 @@
    "fromPrice": 16276,
    "fromMrp": null,
    "rating": 4.5,
-   "reviewCount": 22344,
+   "reviewCount": 22417,
    "warrantyYears": null,
    "inStock": null,
    "pageCheck": "match"
@@ -104,7 +104,7 @@
    "fromPrice": 27684,
    "fromMrp": null,
    "rating": 4.6,
-   "reviewCount": 451,
+   "reviewCount": 473,
    "warrantyYears": 15,
    "inStock": null,
    "pageCheck": "match"
@@ -120,7 +120,7 @@
    "fromPrice": 28765,
    "fromMrp": null,
    "rating": 4.5,
-   "reviewCount": 184,
+   "reviewCount": 189,
    "warrantyYears": 10,
    "inStock": null,
    "pageCheck": "match"
@@ -152,7 +152,7 @@
    "fromPrice": 21656,
    "fromMrp": null,
    "rating": 4.5,
-   "reviewCount": 6688,
+   "reviewCount": 6692,
    "warrantyYears": 10,
    "inStock": null,
    "pageCheck": "match"
@@ -168,7 +168,7 @@
    "fromPrice": 31794,
    "fromMrp": null,
    "rating": 4.2,
-   "reviewCount": 69,
+   "reviewCount": 74,
    "warrantyYears": null,
    "inStock": null,
    "pageCheck": "match"
@@ -184,7 +184,7 @@
    "fromPrice": 30756,
    "fromMrp": null,
    "rating": 4.5,
-   "reviewCount": 135,
+   "reviewCount": 138,
    "warrantyYears": 10,
    "inStock": null,
    "pageCheck": "match"
@@ -200,7 +200,7 @@
    "fromPrice": 10939,
    "fromMrp": null,
    "rating": 4.5,
-   "reviewCount": 156399,
+   "reviewCount": 156447,
    "warrantyYears": null,
    "inStock": null,
    "pageCheck": "match"
@@ -232,7 +232,7 @@
    "fromPrice": 2842,
    "fromMrp": null,
    "rating": 4.6,
-   "reviewCount": 324,
+   "reviewCount": 328,
    "warrantyYears": null,
    "inStock": null,
    "pageCheck": "match"
@@ -248,7 +248,7 @@
    "fromPrice": 2210,
    "fromMrp": null,
    "rating": 4.6,
-   "reviewCount": 324,
+   "reviewCount": 328,
    "warrantyYears": null,
    "inStock": null,
    "pageCheck": "match"
@@ -263,8 +263,8 @@
    "fromSize": "Queen",
    "fromPrice": 36674,
    "fromMrp": null,
-   "rating": 4.6,
-   "reviewCount": 18,
+   "rating": 4.5,
+   "reviewCount": 22,
    "warrantyYears": 15,
    "inStock": null,
    "pageCheck": "match"
@@ -279,8 +279,8 @@
    "fromSize": "Queen",
    "fromPrice": 52799,
    "fromMrp": null,
-   "rating": 4.1,
-   "reviewCount": 17,
+   "rating": 4.2,
+   "reviewCount": 18,
    "warrantyYears": null,
    "inStock": null,
    "pageCheck": "match"
@@ -296,7 +296,7 @@
    "fromPrice": 32834,
    "fromMrp": null,
    "rating": 4.4,
-   "reviewCount": 73,
+   "reviewCount": 80,
    "warrantyYears": 20,
    "inStock": null,
    "pageCheck": "match"
